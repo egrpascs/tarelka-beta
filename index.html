@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- 
+    tarelka-game-accounts
+    -->
+    <div id="etalon" class="etalon">
+        Эталонный объект
+    </div>
+
+    <div class="page">
+        <div class="header">
+            <div class="header__buttons">
+                <button id="pause" class="pause button">Запуск</button>
+                <button id="close" class="close button">Выйти</button>
+                <button id="shop" class="shop button">Магазин</button>
+                <button id="statistics" class="statistics button">Аккаунт</button>
+            </div>
+
+            <div class="header__logo">
+                Тарелка
+            </div>
+
+            <div class="header__statistics">
+                <div class="statistic">
+                    <div id="money-placeholder" class="statistic__category">
+                        Монет
+                    </div>
+                    <div id="money" class="statistic__field">
+                        0
+                    </div>
+                </div>
+
+                <div class="statistic">
+                    <div id="game-placeholder" class="statistic__category">
+                        Игр сыграно
+                    </div>
+                    <div id="game" class="statistic__field">
+                        0
+                    </div>
+                </div>
+
+                <div class="statistic">
+                    <div id="game-placeholder" class="statistic__category">
+                        Время
+                    </div>
+                    <div id="time" class="statistic__field">
+                        -
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="game-box" class="game-box">
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
